@@ -5,7 +5,7 @@
 ## Description
 ### Objectives
 
-This project focuses on handling pipes.
+This project focuses on handling pipes. (I didn't do bonus)
 
 ### Goal
 Your program should be executed as follows:<br />
